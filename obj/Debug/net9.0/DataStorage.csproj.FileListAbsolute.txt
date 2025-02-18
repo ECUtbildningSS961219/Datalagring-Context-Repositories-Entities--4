@@ -1,0 +1,14 @@
+C:\VSC\DataStorage\DataStorage\obj\Debug\net9.0\DataStorage.csproj.AssemblyReference.cache
+C:\VSC\DataStorage\DataStorage\obj\Debug\net9.0\DataStorage.GeneratedMSBuildEditorConfig.editorconfig
+C:\VSC\DataStorage\DataStorage\obj\Debug\net9.0\DataStorage.AssemblyInfoInputs.cache
+C:\VSC\DataStorage\DataStorage\obj\Debug\net9.0\DataStorage.AssemblyInfo.cs
+C:\VSC\DataStorage\DataStorage\obj\Debug\net9.0\DataStorage.csproj.CoreCompileInputs.cache
+C:\VSC\DataStorage\DataStorage\bin\Debug\net9.0\DataStorage.deps.json
+C:\VSC\DataStorage\DataStorage\bin\Debug\net9.0\DataStorage.runtimeconfig.json
+C:\VSC\DataStorage\DataStorage\bin\Debug\net9.0\DataStorage.dll
+C:\VSC\DataStorage\DataStorage\bin\Debug\net9.0\DataStorage.pdb
+C:\VSC\DataStorage\DataStorage\obj\Debug\net9.0\DataStorage.dll
+C:\VSC\DataStorage\DataStorage\obj\Debug\net9.0\refint\DataStorage.dll
+C:\VSC\DataStorage\DataStorage\obj\Debug\net9.0\DataStorage.pdb
+C:\VSC\DataStorage\DataStorage\obj\Debug\net9.0\DataStorage.genruntimeconfig.cache
+C:\VSC\DataStorage\DataStorage\obj\Debug\net9.0\ref\DataStorage.dll
